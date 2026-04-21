@@ -1,0 +1,68 @@
+{
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "masterData": "Master Data",
+    "materials": "Raw Materials",
+    "purchasing": "Purchasing",
+    "production": "Production",
+    "inventory": "Inventory",
+    "qc": "QC & Lab",
+    "sales": "Sales & Deliveries",
+    "settings": "Settings",
+    "logout": "Logout"
+  },
+  "dashboard": {
+    "title": "SYSTEM HUB",
+    "totalUsers": "Total Users",
+    "activeBatches": "Active Batches",
+    "lowStock": "Low Stock Alerts",
+    "resourceDist": "Resource Dist",
+    "sysLogs": "System Logs",
+    "autoRefresh": "AUTO-REFRESH: 5s",
+    "network": "NETWORK: STABLE"
+  },
+  "common": {
+    "language": "Language",
+    "en": "English",
+    "th": "Thai",
+    "zh": "Chinese",
+    "comingSoon": "MODULE PENDING",
+    "comingSoonDesc": "This module is currently being compiled. Core data models are initialized.",
+    "add": "Add New",
+    "edit": "Edit",
+    "delete": "Delete",
+    "cancel": "Cancel",
+    "save": "Save",
+    "actions": "Actions"
+  },
+  "materials": {
+    "title": "RAW MATERIALS",
+    "addMat": "Add Material",
+    "name": "Name",
+    "sku": "SKU/Code",
+    "unit": "Unit",
+    "minStock": "Min Stock",
+    "editMat": "Edit Material"
+  },
+  "inventory": {
+    "title": "INVENTORY MANAGEMENT",
+    "addStock": "Receive Stock",
+    "batch": "Batch Number",
+    "material": "Material",
+    "quantity": "Quantity",
+    "location": "Location",
+    "expiry": "Expiry Date",
+    "status": "Status"
+  },
+  "qc": {
+    "title": "QUALITY CONTROL",
+    "pending": "Pending QC",
+    "approved": "Approved",
+    "rejected": "Rejected",
+    "inspect": "Inspect",
+    "approve": "Approve",
+    "reject": "Reject",
+    "lot": "Lot/Batch",
+    "item": "Item"
+  }
+}
